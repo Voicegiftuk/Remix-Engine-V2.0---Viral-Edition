@@ -8173,8 +8173,29 @@
       "topic": "Personalized Gifts",
       "file": "personalizedgifts.mp3",
       "date": "2026-11-28 16:37:07.744700"
+    },
+    {
+      "id": 1165,
+      "type": "blog",
+      "topic": "Personalized Gifts",
+      "file": "personalizedgifts.html",
+      "date": "2026-11-29 16:42:47.937332"
+    },
+    {
+      "id": 1166,
+      "type": "seo",
+      "topic": "Personalized Gifts",
+      "file": "personalizedgifts-london.html",
+      "date": "2026-11-29 16:42:48.015194"
+    },
+    {
+      "id": 1167,
+      "type": "podcast",
+      "topic": "Personalized Gifts",
+      "file": "personalizedgifts.mp3",
+      "date": "2026-11-29 16:42:48.613852"
     }
   ],
   "social_signals": {},
-  "id_counter": 1164
+  "id_counter": 1167
 }
